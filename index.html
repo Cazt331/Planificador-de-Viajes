@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planificador de Viajes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Planificador de Viajes</h1>
+
+      <form id="formulario-viaje">
+        <div class="form-group">
+          <label for="destino">Destino:</label>
+          <select id="destino" required>
+            <option value="">Selecciona un destino...</option>
+            <option value="Paris">París</option>
+            <option value="Londres">Londres</option>
+            <option value="New York">New York</option>
+            <option value="Tokyo">Tokyo</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fecha">Fecha de viaje:</label>
+          <input type="date" id="fecha" required />
+        </div>
+
+        <div class="form-group">
+          <label for="transporte">Transporte:</label>
+          <select id="transporte" required>
+            <option value="">Selecciona un transporte...</option>
+            <option value="Avión">Avión</option>
+            <option value="Tren">Tren</option>
+            <option value="Autobús">Autobús</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="personas">Número de personas:</label>
+          <input type="number" id="personas" min="1" value="1" required />
+        </div>
+
+        <button type="submit">Registrar Viaje</button>
+      </form>
+
+      <h2>Itinerario Registrado</h2>
+      <div id="lista-itinerario" class="grid-itinerario"></div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
